@@ -2,6 +2,8 @@
 
 A multiplayer Roblox game where players chase erratic babies riding toy karts around a procedurally generated playground. Grab the babies, bring them back to your base, and outscore everyone before the round ends!
 
+[**Play Runaway Babies on Roblox**](https://www.roblox.com/share?code=6ebd99939a5ca0449665772491997cf3&type=ExperienceDetails&stamp=1774488748414)
+
 <p align="center">
   <img src="images/game-preview.png" alt="Runaway Babies - Game Preview" width="700">
 </p>
